@@ -26080,5 +26080,19 @@
       49
     ],
     "special_number": 11
+  },
+  {
+    "draw_id": "26/127",
+    "draw_date": "2026-12-03",
+    "day_of_week": "Thursday",
+    "numbers": [
+      1,
+      2,
+      3,
+      6,
+      10,
+      17
+    ],
+    "special_number": 46
   }
 ]
