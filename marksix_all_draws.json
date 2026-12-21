@@ -26164,5 +26164,33 @@
       46
     ],
     "special_number": 13
+  },
+  {
+    "draw_id": "26/133",
+    "draw_date": "2026-12-17",
+    "day_of_week": "Thursday",
+    "numbers": [
+      9,
+      35,
+      37,
+      42,
+      44,
+      46
+    ],
+    "special_number": 43
+  },
+  {
+    "draw_id": "26/134",
+    "draw_date": "2026-12-19",
+    "day_of_week": "Saturday",
+    "numbers": [
+      4,
+      18,
+      19,
+      38,
+      39,
+      42
+    ],
+    "special_number": 17
   }
 ]
