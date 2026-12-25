@@ -26206,5 +26206,19 @@
       42
     ],
     "special_number": 15
+  },
+  {
+    "draw_id": "26/136",
+    "draw_date": "2026-12-24",
+    "day_of_week": "Thursday",
+    "numbers": [
+      8,
+      24,
+      26,
+      27,
+      40,
+      46
+    ],
+    "special_number": 39
   }
 ]
