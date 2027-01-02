@@ -26234,5 +26234,19 @@
       33
     ],
     "special_number": 11
+  },
+  {
+    "draw_id": "27/001",
+    "draw_date": "2027-01-02",
+    "day_of_week": "Saturday",
+    "numbers": [
+      19,
+      20,
+      23,
+      26,
+      27,
+      40
+    ],
+    "special_number": 37
   }
 ]
